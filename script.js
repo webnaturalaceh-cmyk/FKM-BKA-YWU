@@ -162,7 +162,7 @@
       // Partners
       partnersBadge: "Jaringan & Kolaborasi",
       partnersTitle: "Mitra dan Pendukung Strategis",
-      partnersDesc: "Bergerak bersama berbagai lembaga internasional dan nasional dalam mendorong pemenuhan hak, kesetaraan gender, dan kemandirian wirausaha disabilitas.",
+      partnersDesc: "Bergerak bersama berbagai lembaga internasional dan nasional dalam mendorong pemenuhan hak, kesetaraan gender, dan kemandirian perempuan.",
       partnersViewGrid: "Semua Logo (Grid)",
       partnersViewMarquee: "Animasi Berjalan",
       marqueePause: "Jeda Animasi",
@@ -350,7 +350,7 @@
       // Partners
       partnersBadge: "Network & Collaboration",
       partnersTitle: "Partners and Strategic Supporters",
-      partnersDesc: "Collaborating alongside international and national organizations to champion disability rights fulfillment, gender equality, and entrepreneurial self-reliance.",
+      partnersDesc: "Collaborating alongside international and national organizations to champion rights fulfillment, gender equality, and women's independence.",
       partnersViewGrid: "All Logos (Grid)",
       partnersViewMarquee: "Continuous Slider",
       marqueePause: "Pause Animation",
@@ -735,4 +735,3 @@
     initWorkAreaMap();
   });
 })();
-
