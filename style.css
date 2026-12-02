@@ -846,10 +846,10 @@ body {
   align-items: center;
   translate: 0 0;
   will-change: translate;
-  animation: marquee-scroll 45s linear infinite;
+  animation: marquee-scroll 47.5s linear infinite;
 
   @media (prefers-reduced-motion: reduce) {
-    animation-duration: 95s;
+    animation-duration: 100s;
   }
 }
 
@@ -915,6 +915,14 @@ body {
   height: 3.5rem;
   object-fit: cover;
   object-position: center;
+}
+
+.partner-card img.partner-logo--abdya {
+  max-height: 3.75rem; /* 60px - proporsional dengan logo mitra lainnya */
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 8px;
 }
 
 /* 8. Forced Colors Mode (Windows High Contrast Support) */
